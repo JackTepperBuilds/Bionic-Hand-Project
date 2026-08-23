@@ -51,7 +51,7 @@ class Recognize:
     
         self.warn = 0
 
-        self.landmark_arr = list(None)
+        self.landmark_arr = list()
 
     # If a gesture is recognized by the camera the current gesture is set to 'gesture_str', else 'Nothing' is printed 
     # because no gesture is being recognized.
