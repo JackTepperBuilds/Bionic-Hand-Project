@@ -44,6 +44,7 @@ class Hand:
     # of the last gesture and an inner loop of a 5 finger array of the gesture I am trying to perform.
     def run_hand(self, new_gesture) -> None:
         self.current_gesture = new_gesture
+        print(new_gesture)
 
         # Skips the gesture if "None" is recognized.
         if self.current_gesture not in self.gesture_list:

@@ -10,6 +10,12 @@ def main():
     recognizer = Recognize()
     eyes = Vision()
     hand = Hand()
+
+    # Load the trained models .pkl file.
+    models = joblib.load('/home/jacktherizzler/Bionic-Hand-Project/src/models/models.pkl')
+    
+    # Load the trained models .pkl file.
+    models = joblib.load('/home/jacktherizzler/Bionic-Hand-Project/src/models/models.pkl')
     
     # Event object for controlling the thread (Default = False)
     event = threading.Event()
@@ -22,7 +28,11 @@ def main():
     recog_loop.start() # Runs the recognizer.
 
     while True:
-        hand_wrapper(recognizer, hand, event)
+        # Predict the gesture using collected models
+        gesture_lm = recognizer.landmark_arr
+        pred_gesture = models.predict(gesture_lm)
+
+        hand_wrapper(recognizer, hand, event, pred_gesture)
 
         current_frame = next(x)
         cv.imshow('LIVE', current_frame)
@@ -40,14 +50,7 @@ def main():
             break
 
 # Separate running the hand and opening the camera window to remove conflicts.
-def hand_wrapper(recognizer: Recognize, hand: Hand, event: threading.Event) -> None:
-    # Load the trained models .pkl file.
-    models = joblib.load('/home/jacktherizzler/Bionic-Hand-Project/src/models/models.pkl')
-
-    gesture_lm = recognizer.landmark_arr
-    pred_gesture = models.predict(gesture_lm)
-    print(pred_gesture)
-
+def hand_wrapper(recognizer: Recognize, hand: Hand, event: threading.Event, pred_gesture) -> None:
     # Since the controller constantly runs and stops unlike the recognizer that constantly runs
     # a new thread must be created each time with the new gesture data.
     if hand.actuation.is_alive():
