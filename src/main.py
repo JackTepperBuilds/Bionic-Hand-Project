@@ -46,6 +46,7 @@ def hand_wrapper(recognizer: Recognize, hand: Hand, event: threading.Event) -> N
 
     gesture_lm = recognizer.landmark_arr
     pred_gesture = models.predict(gesture_lm)
+    print(pred_gesture)
 
     # Since the controller constantly runs and stops unlike the recognizer that constantly runs
     # a new thread must be created each time with the new gesture data.

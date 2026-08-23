@@ -18,12 +18,16 @@ class Hand:
 
         # gesture_list dictionary that contains every gesture and their respective tuple of what 
         # fingers whould be up (180 degrees) and what fingers should be down (0 degrees).
-        self.gesture_list: dict[str, tuple] = {"Open_Palm": (0, 0, 0, 0, 0),
-                                            "Closed_Fist": (180, 180, 180, 180, 180),
-                                            "Victory": (0, 0, 180, 180, 180),
-                                            "Thumb_Up": (180, 180, 180, 180, 0),
-                                            "Pointing_Up": (0, 180, 180, 180, 180),
-                                            "ILoveYou": (0, 180, 180, 0, 0)}
+        self.gesture_list: dict[str, tuple] = {"fist": (180, 180, 180, 180, 180),
+                                               "open_palm": (0, 0, 0, 0, 0),
+                                               "pointing": (0, 180, 180, 180, 180),
+                                               "thumbs_up": (180, 180, 180, 180, 0),
+                                               "peace_sign": (0, 0, 180, 180, 180),
+                                               "rock_on": (0, 180, 180, 0, 180),
+                                               "middle_finger": (180, 180, 0, 180, 180),
+                                               "ok_sign": (90, 90, 0, 0, 0),
+                                               "vulcan_salute": (0, 0, 0, 0, 0), # NOTE: change angles when making PID controller
+                                               "shaka_sign": (180, 180, 180, 0, 0)}
 
         # Fingers dictionary containing the channels of each servo on the driver as well as set
         # max and min pulses.
