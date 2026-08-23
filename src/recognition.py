@@ -5,7 +5,6 @@ from vision import Vision
 import cv2 as cv
 import time
 import threading
-from sklearn.ensemble import RandomForestClassifier
 
 WIDTH = 640
 HEIGHT = 480
@@ -196,7 +195,7 @@ class Recognize:
             self.landmarks["PINKY_DIP"] = (ppinky_dip_x, ppinky_dip_y)
             self.landmarks["PINKY_TIP"] = (ppinky_tip_x, ppinky_tip_y)
 
-            for lm_key in self.landmarks
+            for lm_key in self.landmarks:
                 self.landmark_arr = self.landmarks[lm_key]
         else:
             self.warn = 1

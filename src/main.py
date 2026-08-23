@@ -3,6 +3,8 @@ from recognition import Recognize
 from vision import Vision
 import threading
 import cv2 as cv
+import joblib
+from sklearn.ensemble import RandomForestClassifier
 
 def main():
     recognizer = Recognize()
@@ -39,7 +41,11 @@ def main():
 
 # Separate running the hand and opening the camera window to remove conflicts.
 def hand_wrapper(recognizer: Recognize, hand: Hand, event: threading.Event) -> None:
-    gesture = recognizer.gesture_str
+    # Load the trained models .pkl file.
+    models = joblib.load('/home/jacktherizzler/Bionic-Hand-Project/src/models/models.pkl')
+
+    gesture_lm = recognizer.landmark_arr
+    pred_gesture = models.predict(gesture_lm)
 
     # Since the controller constantly runs and stops unlike the recognizer that constantly runs
     # a new thread must be created each time with the new gesture data.
@@ -48,7 +54,7 @@ def hand_wrapper(recognizer: Recognize, hand: Hand, event: threading.Event) -> N
     elif event.is_set():
         hand.actuation.join()
     else:
-        hand.actuation = threading.Thread(target = hand.run_hand, args = (gesture,))
+        hand.actuation = threading.Thread(target = hand.run_hand, args = (pred_gesture,))
         hand.actuation.start()
 
 # Main guard
