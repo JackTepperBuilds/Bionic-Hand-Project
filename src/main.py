@@ -31,8 +31,9 @@ def main():
         # Predict the gesture using collected models
         gesture_lm = recognizer.landmark_arr
         pred_gesture = models.predict(gesture_lm)
+        print(pred_gesture)
 
-        hand_wrapper(recognizer, hand, event, pred_gesture)
+        #hand_wrapper(recognizer, hand, event, pred_gesture)
 
         current_frame = next(x)
         cv.imshow('LIVE', current_frame)
@@ -50,17 +51,17 @@ def main():
             break
 
 # Separate running the hand and opening the camera window to remove conflicts.
-def hand_wrapper(recognizer: Recognize, hand: Hand, event: threading.Event, pred_gesture) -> None:
+#def hand_wrapper(recognizer: Recognize, hand: Hand, event: threading.Event, pred_gesture) -> None:
     # Since the controller constantly runs and stops unlike the recognizer that constantly runs
     # a new thread must be created each time with the new gesture data.
-    if hand.actuation.is_alive():
-        return
-    elif event.is_set():
-        hand.actuation.join()
-    else:
-        hand.actuation = threading.Thread(target = hand.run_hand, args = (pred_gesture,))
-        hand.actuation.start()
+    #if hand.actuation.is_alive():
+        #return
+    #elif event.is_set():
+        #hand.actuation.join()
+    #else:
+        #hand.actuation = threading.Thread(target = hand.run_hand, args = (pred_gesture,))
+        #hand.actuation.start()
 
 # Main guard
-if __name__ == "__main__":
-    main()
+#if __name__ == "__main__":
+    #main()
