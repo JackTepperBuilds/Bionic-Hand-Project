@@ -14,9 +14,6 @@ def main():
     # Load the trained models .pkl file.
     models = joblib.load('/home/jacktherizzler/Bionic-Hand-Project/src/models/models.pkl')
     
-    # Load the trained models .pkl file.
-    models = joblib.load('/home/jacktherizzler/Bionic-Hand-Project/src/models/models.pkl')
-    
     # Event object for controlling the thread (Default = False)
     event = threading.Event()
 
@@ -63,5 +60,5 @@ def main():
         #hand.actuation.start()
 
 # Main guard
-#if __name__ == "__main__":
-    #main()
+if __name__ == "__main__":
+    main()
