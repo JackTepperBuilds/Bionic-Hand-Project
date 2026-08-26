@@ -51,7 +51,7 @@ class Recognize:
     
         self.warn = 0
 
-        self.landmark_arr = list()
+        self.landmark_arr = []
 
     # If a gesture is recognized by the camera the current gesture is set to 'gesture_str', else 'Nothing' is printed 
     # because no gesture is being recognized.
@@ -196,7 +196,7 @@ class Recognize:
             self.landmarks["PINKY_TIP"] = (ppinky_tip_x, ppinky_tip_y)
 
             for lm_key in self.landmarks:
-                self.landmark_arr = self.landmarks[lm_key]
+                self.landmark_array.append(self.landmarks[lm_key])
         else:
             self.warn = 1
             self.gesture_score = None
