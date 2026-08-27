@@ -5,6 +5,7 @@ import threading
 import cv2 as cv
 import joblib
 from sklearn.ensemble import RandomForestClassifier
+import numpy as np
 
 def main():
     recognizer = Recognize()
@@ -25,9 +26,11 @@ def main():
     recog_loop.start() # Runs the recognizer.
 
     while True:
-        # Predict the gesture using collected models
-        gesture_lm = recognizer.landmark_arr
-        pred_gesture = models.predict(gesture_lm)
+        # Flatten the array of landmark tuples into a numpy array and pass to
+        # the classifier for the gesture prediction
+        arr_tuples = recognizer.landmark_arr
+        np_arr = np.ravel(arr_tuples)
+        pred_gesture = models.predict(np_arr)
         print(pred_gesture)
 
         #hand_wrapper(recognizer, hand, event, pred_gesture)

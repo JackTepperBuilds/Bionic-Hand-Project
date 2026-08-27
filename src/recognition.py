@@ -196,7 +196,7 @@ class Recognize:
             self.landmarks["PINKY_TIP"] = (ppinky_tip_x, ppinky_tip_y)
 
             for lm_key in self.landmarks:
-                self.landmark_array.append(self.landmarks[lm_key])
+                self.landmark_arr.append(self.landmarks[lm_key])
         else:
             self.warn = 1
             self.gesture_score = None
