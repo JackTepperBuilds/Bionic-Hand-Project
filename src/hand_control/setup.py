@@ -13,10 +13,10 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='jacktepper',
-    maintainer_email='jacktepper@todo.todo',
-    description='TODO: Package description',
-    license='TODO: License declaration',
+    maintainer='jack',
+    maintainer_email='jatep2005@gmail.com',
+    description='Camera, Controller, and Recognizer for live gesture control',
+    license='TODO',
     extras_require={
         'test': [
             'pytest',
@@ -24,6 +24,9 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'camera_node' = hand_control.camera_node:main',
+            'camera_node' = hand_control.controller_node:main',
+            'camera_node' = hand_control.recognizer_node:main',
         ],
     },
 )
