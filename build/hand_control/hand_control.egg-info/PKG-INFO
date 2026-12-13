@@ -1,8 +1,0 @@
-Metadata-Version: 2.1
-Name: hand-control
-Version: 0.0.0
-Summary: Camera, Controller, and Recognizer for live gesture control
-Maintainer: jack
-Maintainer-email: jatep2005@gmail.com
-License: TODO
-Provides-Extra: test
