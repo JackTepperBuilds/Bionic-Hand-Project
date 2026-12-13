@@ -1,1 +1,6 @@
 gesture_recognizer.task
+
+# colcon workspace output
+build/
+install/
+log/
