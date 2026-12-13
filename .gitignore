@@ -4,3 +4,5 @@ gesture_recognizer.task
 build/
 install/
 log/
+
+__pycashe__/
