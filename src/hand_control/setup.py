@@ -22,11 +22,13 @@ setup(
             'pytest',
         ],
     },
+    # Contains every node so that when you build ros knows what nodes are 
+    # runnable.
     entry_points={
         'console_scripts': [
-            'camera_node' = hand_control.camera_node:main',
-            'camera_node' = hand_control.controller_node:main',
-            'camera_node' = hand_control.recognizer_node:main',
+            'camera_node = hand_control.camera_node:main',
+            'controller_node = hand_control.controller_node:main',
+            'recognizer_node = hand_control.recognizer_node:main',
         ],
     },
 )

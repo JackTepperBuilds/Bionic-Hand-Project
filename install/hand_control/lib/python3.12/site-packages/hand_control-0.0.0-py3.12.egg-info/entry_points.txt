@@ -1,0 +1,4 @@
+[console_scripts]
+camera_node = hand_control.camera_node:main
+controller_node = hand_control.controller_node:main
+recognizer_node = hand_control.recognizer_node:main

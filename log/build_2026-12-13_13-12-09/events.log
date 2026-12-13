@@ -1,0 +1,111 @@
+[0.000000] (-) TimerEvent: {}
+[0.001496] (hand_control) JobQueued: {'identifier': 'hand_control', 'dependencies': OrderedDict()}
+[0.001985] (hand_control) JobStarted: {'identifier': 'hand_control'}
+[0.098678] (-) TimerEvent: {}
+[0.199449] (-) TimerEvent: {}
+[0.300250] (-) TimerEvent: {}
+[0.401207] (-) TimerEvent: {}
+[0.502131] (-) TimerEvent: {}
+[0.603072] (-) TimerEvent: {}
+[0.703973] (-) TimerEvent: {}
+[0.804904] (-) TimerEvent: {}
+[0.905935] (-) TimerEvent: {}
+[1.007198] (-) TimerEvent: {}
+[1.108000] (-) TimerEvent: {}
+[1.208864] (-) TimerEvent: {}
+[1.309671] (-) TimerEvent: {}
+[1.410501] (-) TimerEvent: {}
+[1.511320] (-) TimerEvent: {}
+[1.612057] (-) TimerEvent: {}
+[1.712749] (-) TimerEvent: {}
+[1.813467] (-) TimerEvent: {}
+[1.914226] (-) TimerEvent: {}
+[2.015243] (-) TimerEvent: {}
+[2.116825] (-) TimerEvent: {}
+[2.217689] (-) TimerEvent: {}
+[2.318964] (-) TimerEvent: {}
+[2.420461] (-) TimerEvent: {}
+[2.521251] (-) TimerEvent: {}
+[2.622037] (-) TimerEvent: {}
+[2.722824] (-) TimerEvent: {}
+[2.823604] (-) TimerEvent: {}
+[2.924415] (-) TimerEvent: {}
+[3.025182] (-) TimerEvent: {}
+[3.125900] (-) TimerEvent: {}
+[3.226823] (-) TimerEvent: {}
+[3.328267] (-) TimerEvent: {}
+[3.429064] (-) TimerEvent: {}
+[3.529926] (-) TimerEvent: {}
+[3.630909] (-) TimerEvent: {}
+[3.672836] (hand_control) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/hand_control', 'build', '--build-base', '/home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build', 'install', '--record', '/home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/install.log', '--install-scripts', '$base/lib/hand_control', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/jacktepper/Desktop/Bionic-Hand-Project/src/hand_control', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en', 'USER': 'jacktepper', 'SSH_CLIENT': '192.168.1.47 50536 22', 'LC_TIME': 'en_US.UTF-8', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/jacktepper/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/jacktepper/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/bin/helpers/browser.sh', 'HOME': '/home/jacktepper', 'OLDPWD': '/home/jacktepper/Desktop/Bionic-Hand-Project/src', 'TERM_PROGRAM_VERSION': '1.150.0', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-1083b287-372e-4a4e-8ad8-b3f50fd668f6.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/jacktepper/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/extensions/git/dist/askpass-main.js', 'LC_MONETARY': 'en_US.UTF-8', 'VSCODE_GIT_ASKPASS_NODE': '/home/jacktepper/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/jacktepper/Desktop/Bionic-Hand-Project/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'jacktepper', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '2', 'PATH': '/opt/ros/jazzy/bin:/home/jacktepper/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/jacktepper/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/jacktepper/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/bin/copilot-shim', 'PAPERSIZE': 'letter', 'LC_ADDRESS': 'en_US.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-953799752d.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'en_US.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'en_US.UTF-8', 'LC_IDENTIFICATION': 'en_US.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control', 'COPILOT_DEBUG_NONCE': '934b9d6b97bca4948c0de60b4305d276', 'SSH_CONNECTION': '192.168.1.47 50536 192.168.1.20 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'en_US.UTF-8', 'LC_PAPER': 'en_US.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[3.731099] (-) TimerEvent: {}
+[3.831932] (-) TimerEvent: {}
+[3.932843] (-) TimerEvent: {}
+[4.033658] (-) TimerEvent: {}
+[4.134462] (-) TimerEvent: {}
+[4.235265] (-) TimerEvent: {}
+[4.336040] (-) TimerEvent: {}
+[4.436819] (-) TimerEvent: {}
+[4.537557] (-) TimerEvent: {}
+[4.638343] (-) TimerEvent: {}
+[4.646429] (hand_control) StdoutLine: {'line': b'running egg_info\n'}
+[4.647520] (hand_control) StdoutLine: {'line': b'creating ../../build/hand_control/hand_control.egg-info\n'}
+[4.694798] (hand_control) StdoutLine: {'line': b'writing ../../build/hand_control/hand_control.egg-info/PKG-INFO\n'}
+[4.695549] (hand_control) StdoutLine: {'line': b'writing dependency_links to ../../build/hand_control/hand_control.egg-info/dependency_links.txt\n'}
+[4.696072] (hand_control) StdoutLine: {'line': b'writing entry points to ../../build/hand_control/hand_control.egg-info/entry_points.txt\n'}
+[4.696442] (hand_control) StdoutLine: {'line': b'writing requirements to ../../build/hand_control/hand_control.egg-info/requires.txt\n'}
+[4.696828] (hand_control) StdoutLine: {'line': b'writing top-level names to ../../build/hand_control/hand_control.egg-info/top_level.txt\n'}
+[4.697116] (hand_control) StdoutLine: {'line': b"writing manifest file '../../build/hand_control/hand_control.egg-info/SOURCES.txt'\n"}
+[4.738462] (-) TimerEvent: {}
+[4.806080] (hand_control) StdoutLine: {'line': b"reading manifest file '../../build/hand_control/hand_control.egg-info/SOURCES.txt'\n"}
+[4.807759] (hand_control) StdoutLine: {'line': b"writing manifest file '../../build/hand_control/hand_control.egg-info/SOURCES.txt'\n"}
+[4.809368] (hand_control) StdoutLine: {'line': b'running build\n'}
+[4.809632] (hand_control) StdoutLine: {'line': b'running build_py\n'}
+[4.809963] (hand_control) StdoutLine: {'line': b'creating /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build\n'}
+[4.810231] (hand_control) StdoutLine: {'line': b'creating /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib\n'}
+[4.810442] (hand_control) StdoutLine: {'line': b'creating /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control\n'}
+[4.810671] (hand_control) StdoutLine: {'line': b'copying hand_control/stepper.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control\n'}
+[4.811044] (hand_control) StdoutLine: {'line': b'copying hand_control/recognizer_node.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control\n'}
+[4.811381] (hand_control) StdoutLine: {'line': b'copying hand_control/controller_node.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control\n'}
+[4.811688] (hand_control) StdoutLine: {'line': b'copying hand_control/camera_node.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control\n'}
+[4.811987] (hand_control) StdoutLine: {'line': b'copying hand_control/__init__.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control\n'}
+[4.812248] (hand_control) StdoutLine: {'line': b'copying hand_control/gestures.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control\n'}
+[4.812842] (hand_control) StdoutLine: {'line': b'running install\n'}
+[4.828651] (hand_control) StdoutLine: {'line': b'running install_lib\n'}
+[4.838547] (-) TimerEvent: {}
+[4.883354] (hand_control) StdoutLine: {'line': b'creating /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control\n'}
+[4.883977] (hand_control) StdoutLine: {'line': b'copying /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control/stepper.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control\n'}
+[4.884245] (hand_control) StdoutLine: {'line': b'copying /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control/recognizer_node.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control\n'}
+[4.884523] (hand_control) StdoutLine: {'line': b'copying /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control/controller_node.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control\n'}
+[4.884773] (hand_control) StdoutLine: {'line': b'copying /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control/camera_node.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control\n'}
+[4.885038] (hand_control) StdoutLine: {'line': b'copying /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control/__init__.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control\n'}
+[4.885298] (hand_control) StdoutLine: {'line': b'copying /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control/gestures.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control\n'}
+[4.886916] (hand_control) StdoutLine: {'line': b'byte-compiling /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control/stepper.py to stepper.cpython-312.pyc\n'}
+[4.887660] (hand_control) StdoutLine: {'line': b'byte-compiling /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control/recognizer_node.py to recognizer_node.cpython-312.pyc\n'}
+[4.888667] (hand_control) StdoutLine: {'line': b'byte-compiling /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control/controller_node.py to controller_node.cpython-312.pyc\n'}
+[4.889551] (hand_control) StdoutLine: {'line': b'byte-compiling /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control/camera_node.py to camera_node.cpython-312.pyc\n'}
+[4.890378] (hand_control) StdoutLine: {'line': b'byte-compiling /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control/__init__.py to __init__.cpython-312.pyc\n'}
+[4.890824] (hand_control) StdoutLine: {'line': b'byte-compiling /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control/gestures.py to gestures.cpython-312.pyc\n'}
+[4.891253] (hand_control) StdoutLine: {'line': b'running install_data\n'}
+[4.891530] (hand_control) StdoutLine: {'line': b'creating /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/share/ament_index\n'}
+[4.891741] (hand_control) StdoutLine: {'line': b'creating /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/share/ament_index/resource_index\n'}
+[4.891965] (hand_control) StdoutLine: {'line': b'creating /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/share/ament_index/resource_index/packages\n'}
+[4.892158] (hand_control) StdoutLine: {'line': b'copying resource/hand_control -> /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/share/ament_index/resource_index/packages\n'}
+[4.892412] (hand_control) StdoutLine: {'line': b'copying package.xml -> /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/share/hand_control\n'}
+[4.892663] (hand_control) StdoutLine: {'line': b'running install_egg_info\n'}
+[4.938719] (-) TimerEvent: {}
+[4.950877] (hand_control) StdoutLine: {'line': b'Copying ../../build/hand_control/hand_control.egg-info to /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control-0.0.0-py3.12.egg-info\n'}
+[4.953558] (hand_control) StdoutLine: {'line': b'running install_scripts\n'}
+[5.038886] (-) TimerEvent: {}
+[5.139592] (-) TimerEvent: {}
+[5.240386] (-) TimerEvent: {}
+[5.341195] (-) TimerEvent: {}
+[5.358242] (hand_control) StdoutLine: {'line': b'Installing camera_node script to /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/hand_control\n'}
+[5.359046] (hand_control) StdoutLine: {'line': b'Installing controller_node script to /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/hand_control\n'}
+[5.359372] (hand_control) StdoutLine: {'line': b'Installing recognizer_node script to /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/hand_control\n'}
+[5.360423] (hand_control) StdoutLine: {'line': b"writing list of installed files to '/home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/install.log'\n"}
+[5.441464] (-) TimerEvent: {}
+[5.503103] (hand_control) CommandEnded: {'returncode': 0}
+[5.541841] (-) TimerEvent: {}
+[5.556828] (hand_control) JobEnded: {'identifier': 'hand_control', 'rc': 0}
+[5.561937] (-) EventReactorShutdown: {}

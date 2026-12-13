@@ -1,0 +1,51 @@
+[3.673s] Invoking command in '/home/jacktepper/Desktop/Bionic-Hand-Project/src/hand_control': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/hand_control build --build-base /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build install --record /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/install.log --install-scripts $base/lib/hand_control --single-version-externally-managed install_data
+[4.645s] running egg_info
+[4.645s] creating ../../build/hand_control/hand_control.egg-info
+[4.693s] writing ../../build/hand_control/hand_control.egg-info/PKG-INFO
+[4.693s] writing dependency_links to ../../build/hand_control/hand_control.egg-info/dependency_links.txt
+[4.694s] writing entry points to ../../build/hand_control/hand_control.egg-info/entry_points.txt
+[4.694s] writing requirements to ../../build/hand_control/hand_control.egg-info/requires.txt
+[4.695s] writing top-level names to ../../build/hand_control/hand_control.egg-info/top_level.txt
+[4.695s] writing manifest file '../../build/hand_control/hand_control.egg-info/SOURCES.txt'
+[4.804s] reading manifest file '../../build/hand_control/hand_control.egg-info/SOURCES.txt'
+[4.806s] writing manifest file '../../build/hand_control/hand_control.egg-info/SOURCES.txt'
+[4.807s] running build
+[4.807s] running build_py
+[4.808s] creating /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build
+[4.808s] creating /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib
+[4.808s] creating /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control
+[4.808s] copying hand_control/stepper.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control
+[4.809s] copying hand_control/recognizer_node.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control
+[4.809s] copying hand_control/controller_node.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control
+[4.809s] copying hand_control/camera_node.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control
+[4.810s] copying hand_control/__init__.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control
+[4.810s] copying hand_control/gestures.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control
+[4.811s] running install
+[4.827s] running install_lib
+[4.881s] creating /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control
+[4.882s] copying /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control/stepper.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control
+[4.882s] copying /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control/recognizer_node.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control
+[4.882s] copying /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control/controller_node.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control
+[4.883s] copying /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control/camera_node.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control
+[4.883s] copying /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control/__init__.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control
+[4.883s] copying /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build/lib/hand_control/gestures.py -> /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control
+[4.885s] byte-compiling /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control/stepper.py to stepper.cpython-312.pyc
+[4.885s] byte-compiling /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control/recognizer_node.py to recognizer_node.cpython-312.pyc
+[4.886s] byte-compiling /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control/controller_node.py to controller_node.cpython-312.pyc
+[4.887s] byte-compiling /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control/camera_node.py to camera_node.cpython-312.pyc
+[4.888s] byte-compiling /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control/__init__.py to __init__.cpython-312.pyc
+[4.889s] byte-compiling /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control/gestures.py to gestures.cpython-312.pyc
+[4.889s] running install_data
+[4.889s] creating /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/share/ament_index
+[4.890s] creating /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/share/ament_index/resource_index
+[4.890s] creating /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/share/ament_index/resource_index/packages
+[4.890s] copying resource/hand_control -> /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/share/ament_index/resource_index/packages
+[4.890s] copying package.xml -> /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/share/hand_control
+[4.890s] running install_egg_info
+[4.949s] Copying ../../build/hand_control/hand_control.egg-info to /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages/hand_control-0.0.0-py3.12.egg-info
+[4.951s] running install_scripts
+[5.356s] Installing camera_node script to /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/hand_control
+[5.357s] Installing controller_node script to /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/hand_control
+[5.357s] Installing recognizer_node script to /home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/hand_control
+[5.358s] writing list of installed files to '/home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/install.log'
+[5.502s] Invoked command in '/home/jacktepper/Desktop/Bionic-Hand-Project/src/hand_control' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jacktepper/Desktop/Bionic-Hand-Project/install/hand_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/hand_control build --build-base /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/build install --record /home/jacktepper/Desktop/Bionic-Hand-Project/build/hand_control/install.log --install-scripts $base/lib/hand_control --single-version-externally-managed install_data
