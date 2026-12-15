@@ -36,6 +36,22 @@ class CameraNode(Node):
         self.picam.configure(config)
         self.picam.start()
 
+        self.image_publish = self.create_publisher(String, '/image_frame', 10) 
+
+    # Package the openCV frame to a ros message
+    def image_packager(self):
+        while True:
+            ret, cv_image = cv.read()
+
+            if not ret or cv_image is None:
+                self.get_logger().warning("Frame not captured")
+                return 
+
+            # Automatically fills 'Image' message except timestamp
+            image = bridge.cv2_to_imgmsg(cv_image, encoding = 'bgr8')
+            image.header.stamp = self.get_clock().now().to_msg()
+            self.image_publish.publish(image)
+
 def main(args=None):
     rclpy.init(args=args)
     node = CameraNode()
