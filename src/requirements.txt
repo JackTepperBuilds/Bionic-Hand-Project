@@ -1,7 +1,5 @@
-adafruit-blinka
-adafruit-circuitpython-motor
-adafruit-circuitpython-pca9685
-picamera2
-opencv-contrib-python
-mediapipe
-numpy
+adafruit-blinka                     # board & busio
+adafruit-circuitpython-motor        # servo module
+adafruit-circuitpython-pca9685      # servo driver library
+mediapipe                           # recognition library
+numpy==1.26.4                       # version of numpy that leads to no dependency errors
