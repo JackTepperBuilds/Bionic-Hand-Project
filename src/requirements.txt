@@ -1,5 +1,6 @@
 adafruit-blinka                     # board & busio
 adafruit-circuitpython-motor        # servo module
 adafruit-circuitpython-pca9685      # servo driver library
+adadruit-extended-bus
 mediapipe                           # recognition library
 numpy==1.26.4                       # version of numpy that leads to no dependency errors
